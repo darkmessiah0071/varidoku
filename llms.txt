@@ -1,0 +1,52 @@
+# Varidoku
+
+> Varidoku is a Chrome extension for playing 30 types of sudoku in a popup, side panel or full tab. Puzzles are generated on the user's device, have one solution, and can be solved without guessing.
+
+Who it is for: casual sudoku players, variant sudoku fans, learners, teachers and people who set their own puzzles.
+
+## Puzzle types
+- Classic: Rows, columns and boxes. The original.
+- Mini 4×4: One-minute puzzles with digits 1–4.
+- Mini 6×6: A coffee-break grid with digits 1–6.
+- Jumbo 12×12: Twelve symbols, twelve boxes.
+- Giant 16×16: Sixteen symbols: 1–9 and A–G.
+- Samurai: Five overlapping grids solved as one.
+- Jigsaw: Irregular regions replace the boxes.
+- Diagonal X: Both long diagonals count too.
+- Windoku: Four extra windows inside the grid.
+- Disjoint: Matching box positions never repeat.
+- Anti-Knight: No repeats a knight’s move apart.
+- Anti-King: No repeats touching, even at corners.
+- Non-Consecutive: Neighbours are never one apart.
+- Killer: Cages with totals, few or no digits given.
+- Arrow: Shafts add up to their circles.
+- Little Killer: Diagonal totals around the edge.
+- Sandwich: Sums trapped between the 1 and the 9.
+- XV: Pairs adding to 10 or 5.
+- Kropki: White dots: consecutive. Black dots: double.
+- Greater Than: Inequality signs inside every box.
+- Even-Odd: Circles are odd, squares are even.
+- Quadruple: Corner circles list digits around them.
+- Thermo: Digits climb from the bulb.
+- German Whispers: Line neighbours differ by 5 or more.
+- Dutch Whispers: Line neighbours differ by 4 or more.
+- Renban: Lines hold consecutive sets, any order.
+- Palindrome: Lines read the same both ways.
+- Between Lines: Line digits sit between the end circles.
+- Skyscraper: Count the visible towers from the edge.
+- Fusion: Two rule sets combined in one grid.
+
+## Basic (included, no card, no time limit)
+Classic, Mini 4x4, Mini 6x6, Jigsaw, Diagonal X and Even-Odd; two daily puzzles including a daily variant; 3 worked hints a day; 4 lessons; stats, streaks and backups; playing shared puzzles.
+
+## Premium
+All 30 types, unlimited worked hints, all 14 technique lessons, the puzzle creator with solution checking, printing, a 30-day daily archive, extra themes and times by type.
+- Monthly: $2.99 per month
+- Yearly: $14.99 per year
+- Lifetime: $29.99 once
+
+## Links
+- [Home](https://darkmessiah0071.github.io/varidoku/)
+- [Privacy](https://darkmessiah0071.github.io/varidoku/privacy.html)
+- [Terms](https://darkmessiah0071.github.io/varidoku/terms.html)
+- [Support](https://darkmessiah0071.github.io/varidoku/support.html)
