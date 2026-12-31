@@ -1,5 +1,5 @@
 /* Change LIVE to true once the Chrome Web Store has approved the item. Before that the store page would be an error. */
-const LIVE = false;
+const LIVE = true;
 const CHROME_ID = 'higdciiimkejdecpppggdlmljefjiboi';
 if (LIVE) document.querySelectorAll('[data-store]').forEach(a => { a.href = 'https://chromewebstore.google.com/detail/' + CHROME_ID; a.textContent = 'Add to Chrome'; a.classList.remove('off'); });
 (function () {
